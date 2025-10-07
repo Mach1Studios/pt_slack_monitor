@@ -1,0 +1,17 @@
+{
+  "slack_user_token": "YOUR_SLACK_TOKEN_HERE",
+  "status_emoji": ":pt:",
+  "status_expiration_minutes": 0,
+  "status_include_path": false,
+  "display_name": "Your Display Name",
+  "stale_minutes": 120,
+  "heartbeat_seconds": 30,
+  "poll_seconds": 3,
+  "use_events_first": true,
+  "start_enabled": true,
+  "log_level": "INFO",
+  "avid_company": "QDepartment",
+  "avid_application": "PT-Slack-Tray",
+  "enable_channel_notifications": true,
+  "notify_channel_id": "C09JF13QR5Y"
+}
